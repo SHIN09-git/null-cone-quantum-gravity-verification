@@ -1,5 +1,7 @@
 # 光锥量子引力独立核验
 
+[从这里开始：版本、Lean 与复跑](START-HERE.md)
+
 [English README](README.md) · [v0.2.0 发布页](https://github.com/SHIN09-git/null-cone-quantum-gravity-verification/releases/tag/v0.2.0) · [研究对象 arXiv:2611.34924v1](https://arxiv.org/abs/2611.34924v1)
 
 ## 第二阶段 · 最后一条边界闭合时，振幅之和是否收敛

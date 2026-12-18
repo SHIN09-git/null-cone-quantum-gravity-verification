@@ -1,5 +1,7 @@
 # Independent verification of null-cone quantum gravity
 
+[Start here: releases, Lean and reproduction](START-HERE.md)
+
 [中文说明](README_CN.md) · [v0.2.0 release](https://github.com/SHIN09-git/null-cone-quantum-gravity-verification/releases/tag/v0.2.0) · [Primary manuscript v1](https://arxiv.org/abs/2611.34924v1)
 
 ## Section 5.2 · Closing the last cut
