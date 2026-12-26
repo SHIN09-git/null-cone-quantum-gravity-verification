@@ -1,3 +1,5 @@
+> **Previous grants and retained materials.** For this navigation branch, see [licensing scope](LICENSING.md) and [MITNC-1.1](LICENSE). The notice below preserves the [previous terms](https://github.com/SHIN09-git/null-cone-quantum-gravity-verification/blob/4f0f64d2d192edc217cbf5346a39e3a4f273b21b/LICENSE.md) and credits.
+
 # Licensing and attribution
 
 The following licenses apply to the original materials in this public release to the extent the project can grant rights.

@@ -1,5 +1,7 @@
 # 光锥量子引力独立核验：版本与复跑入口
 
+> **许可更新 · 2026-12-27**　本导航分支[列明的自有原创部分](LICENSING.md)采用 [MITNC-1.1](LICENSE)。旧授权与等秩补篇保持原样。[Lean 候选版](https://github.com/SHIN09-git/null-cone-quantum-gravity-verification/releases/tag/v0.3.0-rc.2)单独发布。
+
 [中文原始首页](README_CN.md) · [English project README](README.md)
 
 这里并列的是原文核验的三个版本入口，不是对原始理论的整体认证。历史发布标签、科学文件和实验基准都保留原样。本导航分支只为两个首页和新增导航页更新了文件清单。
