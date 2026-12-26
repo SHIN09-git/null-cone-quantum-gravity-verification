@@ -1,5 +1,7 @@
 # 光锥量子引力独立核验
 
+> **许可更新 · 2026-12-27**　主分支[列明的自有原创部分](LICENSING.md)采用 [MITNC-1.1](LICENSE)。旧授权与等秩补篇保持原样。[Lean 候选版](https://github.com/SHIN09-git/null-cone-quantum-gravity-verification/releases/tag/v0.3.0-rc.2)单独发布。
+
 [从这里开始：版本、Lean 与复跑](START-HERE.md)
 
 [English README](README.md) · [v0.2.0 发布页](https://github.com/SHIN09-git/null-cone-quantum-gravity-verification/releases/tag/v0.2.0) · [研究对象 arXiv:2611.34924v1](https://arxiv.org/abs/2611.34924v1)
@@ -81,4 +83,4 @@ python -B tools/snapshot.py --zip ../rebuilt-snapshot.zip
 
 项目负责人确定研究问题和范围，并授权公开本版。OpenAI Codex 完成主推导、编写并运行符号计算与数值程序、整理报告和发布材料。第一阶段另开了独立 AI 上下文，先只读原论文并写下推导，再对照主审结果，检验两个推广命题并编写仅依赖 Python 标准库的脚本。每个数学结论的依据都是列出的证明。
 
-截至 2026 年 11 月 26 日，项目记录中没有人工逐式核验的签署或记录，也没有针对这份核验成果的外部同行评审报告。原论文的作者与本核验项目分别署名。建议引用方式、论文指纹和使用许可见[版本记录](VERSION.md)、[原文指纹](reference/paper.json)和[许可说明](LICENSE.md)。
+截至 2026 年 11 月 26 日，项目记录中没有人工逐式核验的签署或记录，也没有针对这份核验成果的外部同行评审报告。原论文的作者与本核验项目分别署名。建议引用方式、论文指纹和使用许可见[版本记录](VERSION.md)、[原文指纹](reference/paper.json)和[许可说明](LICENSING.md)。

@@ -1,5 +1,9 @@
 # Version record
 
+## 2026-12-27 · Main branch licensing update
+
+[License scope](LICENSING.md) covers independently licensed project contributions. The equal-rank supplement retains its own terms. The separate [Lean candidate v0.3.0-rc.2](https://github.com/SHIN09-git/null-cone-quantum-gravity-verification/releases/tag/v0.3.0-rc.2) carries the licensing update on top of rc.1. The stable research release remains v0.2.0.
+
 ## v0.2.0 · 26 November 2026
 
 *Closing the last cut in null-cone quantum gravity*. The phase-two note audits (5.30c)–(5.39) against Sections 2–6 and Appendices A–E, with follow-on checks of (5.44) and (5.66). Cite the Null-cone amplitude verification project, version v0.2.0, and the immutable tagged release when referring to this analysis. The findings concern the fixed v1 manuscript. [Tagged release](https://github.com/SHIN09-git/null-cone-quantum-gravity-verification/releases/tag/v0.2.0) · [English note](phase2/report/report.pdf) · [中文报告](phase2/REPORT_CN.md)

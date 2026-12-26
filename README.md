@@ -1,5 +1,7 @@
 # Independent verification of null-cone quantum gravity
 
+> **Licensing update · 2026-12-27.** [MITNC-1.1](LICENSE) covers the [listed original contributions](LICENSING.md) on main. Prior grants and the equal-rank supplement are unchanged. The [Lean candidate](https://github.com/SHIN09-git/null-cone-quantum-gravity-verification/releases/tag/v0.3.0-rc.2) is published separately.
+
 [Start here: releases, Lean and reproduction](START-HERE.md)
 
 [中文说明](README_CN.md) · [v0.2.0 release](https://github.com/SHIN09-git/null-cone-quantum-gravity-verification/releases/tag/v0.2.0) · [Primary manuscript v1](https://arxiv.org/abs/2611.34924v1)
@@ -85,4 +87,4 @@ The first command reads the two official v1 files over HTTPS and verifies their 
 
 The project lead defined the question and scope and authorized this release. OpenAI Codex developed the primary proofs, wrote and ran the symbolic and numerical programs, and prepared the report and release files. A separate AI context read the manuscript before seeing the first analysis, developed adversarial checks and wrote the standard-library script. The analytic arguments are available for inspection. Model agreement supplies no independent mathematical proof.
 
-As of 26 November 2026 the project record contains no signed or documented human line-by-line mathematical audit and no external peer-review report for this verification. The studied paper's author is credited for the paper. For citation and the public-release terms, see the [version record](VERSION.md) and [licensing notice](LICENSE.md).
+As of 26 November 2026 the project record contains no signed or documented human line-by-line mathematical audit and no external peer-review report for this verification. The studied paper's author is credited for the paper. For citation and the public-release terms, see the [version record](VERSION.md) and [licensing notice](LICENSING.md).
