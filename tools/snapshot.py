@@ -6,7 +6,7 @@ from pathlib import Path
 from zipfile import ZIP_STORED, ZipFile, ZipInfo
 
 ROOT = Path(__file__).resolve().parents[1]
-PREFIX = "null-cone-gravity-v0.3.0-rc.1"
+PREFIX = "null-cone-gravity-v0.3.0-rc.2"
 MANIFEST = "SHA256SUMS"
 
 

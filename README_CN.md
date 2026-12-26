@@ -1,8 +1,10 @@
 # 光锥量子引力独立核验
 
+> **[Lean 候选版 v0.3.0-rc.2](https://github.com/SHIN09-git/null-cone-quantum-gravity-verification/releases/tag/v0.3.0-rc.2) · 仅变更许可**　[列明的自有原创部分](LICENSING.md)采用 [MITNC-1.1](LICENSE)。证明和研究结果与 rc.1 一致，旧授权不变。
+
 [English README](README.md) · [v0.2.0 发布页](https://github.com/SHIN09-git/null-cone-quantum-gravity-verification/releases/tag/v0.2.0) · [研究对象 arXiv:2611.34924v1](https://arxiv.org/abs/2611.34924v1)
 
-## 第三阶段 · Lean 4 本地候选版 v0.3.0-rc.1
+## 第三阶段 · 沿用 v0.3.0-rc.1 的 Lean 4 证明
 
 同一个无限维模型中，五组投影都趋于恒等，未归一化闭合振幅却给出五种极限。候选版包含逐条 Lean 声明、原文对照、假设清单和复编记录。历史公开版本仍可从原标签取得。[中文报告](phase3/REPORT_CN.md) · [复现说明](phase3/README.md) · [定理索引](phase3/FORMALIZATION_MAP.md)
 
@@ -83,4 +85,4 @@ python -B tools/snapshot.py --zip ../rebuilt-snapshot.zip
 
 项目负责人确定研究问题和范围，并授权公开第一、第二阶段的成果。OpenAI Codex 完成主推导、编写并运行符号计算与数值程序、整理报告和发布材料。第一阶段另开了独立 AI 上下文，先只读原论文并写下推导，再对照主审结果，检验两个推广命题并编写仅依赖 Python 标准库的脚本。每个数学结论的依据都是列出的证明。
 
-截至 2026 年 11 月 26 日，项目记录中没有人工逐式核验的签署或记录，也没有针对这份核验成果的外部同行评审报告。原论文的作者与本核验项目分别署名。建议引用方式、论文指纹和使用许可见[版本记录](VERSION.md)、[原文指纹](reference/paper.json)和[许可说明](LICENSE.md)。
+截至 2026 年 11 月 26 日，项目记录中没有人工逐式核验的签署或记录，也没有针对这份核验成果的外部同行评审报告。原论文的作者与本核验项目分别署名。建议引用方式、论文指纹和使用许可见[版本记录](VERSION.md)、[原文指纹](reference/paper.json)和[许可说明](LICENSING.md)。

@@ -1,5 +1,9 @@
 # Version record
 
+## v0.3.0-rc.2 · 2026-12-27 · Licensing only
+
+This [release](https://github.com/SHIN09-git/null-cone-quantum-gravity-verification/releases/tag/v0.3.0-rc.2) keeps the research snapshot and proof sources of [rc.1](https://github.com/SHIN09-git/null-cone-quantum-gravity-verification/releases/tag/v0.3.0-rc.1). It updates [licensing](LICENSING.md) and package metadata only. The archive root is `null-cone-gravity-v0.3.0-rc.2/`. The stable research release remains v0.2.0.
+
 ## v0.3.0-rc.1 · Local Lean verification candidate
 
 The candidate branches from public v0.2.0, commit `44df2c1e4915c0e654dd5907d91b775e83f31326`. The proof toolchain and all dependency revisions are locked in phase3. The archive root for this candidate is `null-cone-gravity-v0.3.0-rc.1/`. [Phase-three project](phase3/README.md) · [Machine evidence](phase3/evidence/run.json)

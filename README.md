@@ -1,8 +1,10 @@
 # Independent verification of null-cone quantum gravity
 
+> **[Lean candidate v0.3.0-rc.2](https://github.com/SHIN09-git/null-cone-quantum-gravity-verification/releases/tag/v0.3.0-rc.2) · Licensing only.** The [listed original contributions](LICENSING.md) use [MITNC-1.1](LICENSE). The proofs and results are identical to rc.1. Earlier grants remain in place.
+
 [中文说明](README_CN.md) · [v0.2.0 release](https://github.com/SHIN09-git/null-cone-quantum-gravity-verification/releases/tag/v0.2.0) · [Primary manuscript v1](https://arxiv.org/abs/2611.34924v1)
 
-## Local v0.3.0-rc.1 candidate · Lean 4
+## Lean 4 · Research snapshot from v0.3.0-rc.1
 
 Lean checks the five incompatible cutoffs of a single bounded insertion, the finite-rank inequalities behind (5.39), and the scalar series in (4.33). Use the phase-three directory for the toolchain, fully stated theorems, independent semantic review, and build logs. The earlier public releases can still be obtained at their original tags. [Lean project](phase3/README.md) · [English report](phase3/REPORT_EN.md) · [Theorem map](phase3/FORMALIZATION_MAP.md)
 
@@ -85,4 +87,4 @@ The first command reads the two official v1 files over HTTPS and verifies their 
 
 The project lead defined the question and scope and authorized the published phase-one and phase-two releases. OpenAI Codex developed the primary proofs, wrote and ran the symbolic and numerical programs, and prepared the report and release files. A separate AI context read the manuscript before seeing the first analysis, developed adversarial checks and wrote the standard-library script. The analytic arguments are available for inspection. Model agreement supplies no independent mathematical proof.
 
-As of 26 November 2026 the project record contains no signed or documented human line-by-line mathematical audit and no external peer-review report for this verification. The studied paper's author is credited for the paper. For citation and the public-release terms, see the [version record](VERSION.md) and [licensing notice](LICENSE.md).
+As of 26 November 2026 the project record contains no signed or documented human line-by-line mathematical audit and no external peer-review report for this verification. The studied paper's author is credited for the paper. For citation and the public-release terms, see the [version record](VERSION.md) and [licensing notice](LICENSING.md).
